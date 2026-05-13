@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "project-mgmt",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:/one/pro_v1/project-mgmt/backend/server.js"],
+      "port": 3000
+    },
+    {
+      "name": "empflow",
+      "runtimeExecutable": "C:/Python314/python.exe",
+      "runtimeArgs": ["C:/one/pro_v1/start_empflow.py"],
+      "port": 8000
+    }
+  ]
+}

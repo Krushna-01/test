@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\one\\\\pro_v1\" -Recurse -Filter \"*.exe\")",
+      "Bash(Select-Object FullName, Length, LastWriteTime)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(python -c ' *)",
+      "Bash(curl -s http://localhost:8000/api/health)"
+    ]
+  }
+}
